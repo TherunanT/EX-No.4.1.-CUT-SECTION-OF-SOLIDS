@@ -27,8 +27,6 @@ To create the solid model from given drawing and section the solid model
 5. Use a Trim tool to trim the unnecessary parts.
 6. Then mirror it to the other side using the Mirror tool.
 7. Click Finish Sketch.
-	
-<img width="410" height="513" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/2924d066-6b60-4a51-98f4-548c334ea69b" />
 
 <img width="261" height="326" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/615092da-a161-468e-9f9b-04bcb127fca9" />
     
@@ -46,6 +44,9 @@ To create the solid model from given drawing and section the solid model
 3. Draw  two concentric circles at the centre of the base plate.
 4. Set the outer diameter to 50 mm and the inner circle diameter to 20mm.
 5. Click Finish Sketch to complete the circular profile.
+
+<img width="410" height="513" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/2924d066-6b60-4a51-98f4-548c334ea69b" />
+
 ### Step-5: Extruding the Circular Profile
 1. Select the Extrude command.
 2. Select the circular profile created in the previous step.
