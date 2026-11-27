@@ -1,5 +1,5 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 21-10-2026
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -11,36 +11,82 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+### Step-1: Start Sketch command and Select the Plane  
+1. Open Autodesk Fusion 360.
+2. Create a new design file.
+3. Click on Create Sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
+<img width="296" height="370" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/768ab2f2-6e8b-4730-880c-0ae227df5c7a" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+4. Select the Top(XY) Plane.
+### Step-2: Draw the Base Profile 
+1. Select Sketch > Circle > Center Diameter Circle.
+2. Draw a circle of diameter 50mm with origin as center point.
+3. Draw another circle of radius 15mm at a point 35mm away from the origin .
+4. Draw two lines using the line tool and tangent those to the 50mm diameter circle and 15mm radius circle.
+5. Use a Trim tool to trim the unnecessary parts.
+6. Then mirror it to the other side using the Mirror tool.
+7. Click Finish Sketch.
+	
+<img width="410" height="513" alt="Screenshot (38)" src="https://github.com/user-attachments/assets/2924d066-6b60-4a51-98f4-548c334ea69b" />
 
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
+<img width="261" height="326" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/615092da-a161-468e-9f9b-04bcb127fca9" />
+    
+### Step-3: Extrude the Base Profile 
+1. Select the Extrude command from the Solid toolbar.
+2. Choose the profile leaving the two inner circles on sides from the sketch.
+3. Enter the extrusion height as 10mm.
+4. Press Enter to complete the extrusion.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="454" height="806" alt="Screenshot      (82)" src="https://github.com/user-attachments/assets/8de881b5-675b-4b8a-bfd0-ac65df893985" />
+  
+### Step-4: Create the Central Circular Part
+1. Select the top surface of the base plate and click Create Sketch.
+2. Select the Center Diameter Circle tool.
+3. Draw  two concentric circles at the centre of the base plate.
+4. Set the outer diameter to 50 mm and the inner circle diameter to 20mm.
+5. Click Finish Sketch to complete the circular profile.
+### Step-5: Extruding the Circular Profile
+1. Select the Extrude command.
+2. Select the circular profile created in the previous step.
+3. Enter 28mm as the extrusion distance.
+4. Press Enter to create the raised cylindrical portion.
+### Step-6: Create the Counter Bore 
+1. Select the top surface of the cylindrical boss and create a new sketch.
+2. Choose the Center Diameter Circle tool.
+3. Draw a circle at the centre of the boss with a diameter of 30 mm..
+4. Click Finish Sketch to complete the sketch.
+### Step-7: Cut the Counter Bore
+1. Select the Extrude command from the Solid toolbar.
+2. Select the circle.
+3. Change the operation to Cut.
+4. Set the cutting depth to 6 mm.
+5. Press Enter to create the counterbore.
 
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+ <img width="454" height="806" alt="Screenshot      (82)" src="https://github.com/user-attachments/assets/2ddc4490-afe7-448f-87de-713a32fe73ab" />
+ 
+### Step-8:  Create the Side Hole 
+1. Select the vertical side face of the central cylindrical portion.
+2. Click Create Sketch and choose the Center Diameter Circle tool.
+3. Draw a circle with a diameter of 6 mm.
+4. Position the circle according to the given drawing, maintaining the specified 12 mm offset.
+5. Click Finish Sketch.
+### Step-9: Cut the Side Hole
+1. Select the circular profile and choose the Extrude command.
+2. Change the operation to Cut.
+3. Extend the cut through the required portion of the solid.
+4. Press Enter to complete the operation.
+### Step-10: Create drawing file
+1. Click File > New > Drawing
+2. Place the section views of the projection.
+3. Mark the dimensions.
 
 ## OUTPUT:
+
+<img width="956" height="683" alt="Screenshot (93)" src="https://github.com/user-attachments/assets/9010f535-22be-4cbb-a800-f9901e855071" />
+
+<img width="950" height="679" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/843c2233-db36-4087-aedf-3d583633765e" />
+
 
 ## RESULT:
 
